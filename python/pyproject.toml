@@ -3,7 +3,7 @@ requires = ["setuptools>=42", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "podman-mcp-server"
+name = "iflow-mcp_manusa-podman-mcp-server"
 version = "0.0.0"
 description = "Model Context Protocol (MCP) server for container runtimes (Podman and Docker)"
 readme = {file="README.md", content-type="text/markdown"}
@@ -18,8 +18,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/manusa/podman-mcp-server"
-Repository = "https://github.com/manusa/podman-mcp-server"
+Homepage = "https://github.com/iflow-mcp/manusa-podman-mcp-server"
+Repository = "https://github.com/iflow-mcp/manusa-podman-mcp-server"
 
 [project.scripts]
-podman-mcp-server = "podman_mcp_server:main"
+iflow-mcp_manusa-podman-mcp-server = "podman_mcp_server:main"
